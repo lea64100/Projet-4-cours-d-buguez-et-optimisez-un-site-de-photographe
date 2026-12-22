@@ -109,7 +109,7 @@ body {
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
   color: #fff;
-  background-color: #beb45a;
+  background-color: #000000;
   border-radius: 0;
 }
 
